@@ -20,3 +20,4 @@
 2026-11-24 | https://www.tasswa.com.sa/insights/saudi-spending
 2026-12-01 | https://www.tasswa.com.sa/insights/riyadh-residential-sector
 2026-12-06 | https://www.tasswa.com.sa/insights/alibaba-case-study
+2026-12-08 | https://www.tasswa.com.sa/insights/emaar-case-study
