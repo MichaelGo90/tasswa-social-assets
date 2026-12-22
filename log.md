@@ -24,3 +24,4 @@
 2026-12-13 | https://www.tasswa.com.sa/insights/orascom-construction-case-study
 2026-12-15 | https://www.tasswa.com.sa/insights/ezdan-case-study
 2026-12-20 | https://www.tasswa.com.sa/insights/yum-brands-case-study
+2026-12-22 | https://www.tasswa.com.sa/insights/tesla-case-study
