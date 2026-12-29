@@ -26,3 +26,4 @@
 2026-12-20 | https://www.tasswa.com.sa/insights/yum-brands-case-study
 2026-12-22 | https://www.tasswa.com.sa/insights/tesla-case-study
 2026-12-27 | https://www.tasswa.com.sa/insights/global-economy
+2026-12-29 | https://www.tasswa.com.sa/insights/saudi-non-oil-economy
